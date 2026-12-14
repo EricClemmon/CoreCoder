@@ -387,3 +387,19 @@ Before you send anything, run `pytest tests/ -q`, `ruff check corecoder tests`, 
 By [Yufeng He](https://github.com/he-yufeng), formerly at Moonshot AI (Kimi). I earlier wrote a fairly complete [Claude Code source analysis](article/claude-code-source-analysis.md) (written in Chinese); this project is its hands-on counterpart: that one walks you through reading it, this one through rebuilding it.
 
 > CoreCoder was formerly named NanoCoder; it was renamed to avoid confusion with [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder), and old links redirect here automatically.
+
+
+## Sponsors
+
+Does your company use CoreCoder? Consider becoming a sponsor to support maintenance.
+
+[![GitHub Sponsors](https://img.shields.io/badge/sponsor-30363D?logo=GitHub-Sponsors&logoColor=#white)](https://github.com/sponsors/EricClemmon)
+
+### Gold Sponsors
+<!-- Gold sponsors get logo placement here -->
+
+### Silver Sponsors
+<!-- Silver sponsors get logo placement here -->
+
+### Backers
+Thank you to every individual backer on GitHub Sponsors! Your support means the world.

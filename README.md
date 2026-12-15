@@ -387,3 +387,16 @@ Before you send anything, run `pytest tests/ -q`, `ruff check corecoder tests`, 
 By [Yufeng He](https://github.com/he-yufeng), formerly at Moonshot AI (Kimi). I earlier wrote a fairly complete [Claude Code source analysis](article/claude-code-source-analysis.md) (written in Chinese); this project is its hands-on counterpart: that one walks you through reading it, this one through rebuilding it.
 
 > CoreCoder was formerly named NanoCoder; it was renamed to avoid confusion with [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder), and old links redirect here automatically.
+
+
+---
+
+Crafted with ❤️ by the EricClemmon/CoreCoder team.
+
+If this project helps you, please give it a ⭐ — it means a lot!
+
+[![Follow](https://img.shields.io/badge/follow-EricClemmon-blue?style=social&logo=github)](https://github.com/EricClemmon)
+[![Twitter](https://img.shields.io/twitter/follow/EricClemmon?style=social)](https://twitter.com/EricClemmon)
+
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Back to top](https://img.shields.io/badge/Back-to%20top-9ca3af)](#repo)
